@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Insurance BFF Application
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
